@@ -96,7 +96,7 @@ Caso não queira usar o Valgrind, o comando de compilação é ```make```
 
 Caso queira usar o Valgrind, o comando de compilação é ```make val```
 
-Obs: Uma vez que o Valgrind intercepta cada etapa da execução com o intuito de achar vazamentos de memória, além de outros erros, **a execução com ele é muito mais lenta do que sem**. Entretanto, para um projeto desse vigor, que aloca muito memória dinamicamente, o seu uso foi essencial ao longo do desenvolvimento do código para se assegurar o correto tratamento da pilha de memória, e recomendamos ao usuário que o utilize para também se certificar que o progama roda sem vazar memória e sem gerar erros que muitas vezes passam despercebidos ao utilizar apenas o gcc.
+Obs: Uma vez que o Valgrind intercepta cada etapa da execução com o intuito de achar vazamentos de memória, além de outros erros, **a execução com ele é muito mais lenta do que sem**.
 
 ### Limpar
 
@@ -262,15 +262,15 @@ O script irá:
 
 ## Vídeo de Apresentação
 
-[![Assista ao Vídeo](https://img.youtube.com)](https://youtu.be)
+[![Assista ao Vídeo](https://img.youtube.com)](https://youtu.be/a1p3v4y6v44?si=kQDDsSuHLnvcwHIG)
 
-> Caso o vídeo acima não carregue, você pode assistir [diretamente no YouTube](https://youtu.be) ou baixar via [Google Drive](https://drive.google.com).
+> Caso o vídeo acima não carregue, você pode assistir [diretamente no YouTube](https://youtu.be/a1p3v4y6v44?si=kQDDsSuHLnvcwHIG).
 
 ---
 
 ## Relatório
 
-O relatório completo em PDF está disponível em `report/relatorio.pdf` e contém:
+O relatório completo em PDF está disponível em `docs/relatorio.pdf` e contém:
 
 - Introdução e descrição do sistema
 - Arquitetura e heurísticas

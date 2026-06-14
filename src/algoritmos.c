@@ -69,8 +69,7 @@ metrics selectionSort1(int arr[], int n) {
 }
 
 //função selectionSort, retorna o struct metrics m completo (com tempo).
-metrics selectionSort(int arr[], int n)
-{
+metrics selectionSort(int arr[], int n){
     clock_t inicio = clock();
     metrics m =selectionSort1(arr, n);
     clock_t fim = clock();
@@ -196,8 +195,7 @@ void swap( int *a, int *b, metrics *m){
 
 //função heapify: ajusta a árvore binária para que ela satisfaça a propriedade de heap máximo (nenhum pai menor que o filho);
 //sem parâmetros retornados
-void heapify(int arr[], int n, int i, metrics *m, int profundidade)
-{
+void heapify(int arr[], int n, int i, metrics *m, int profundidade){
     m->recursive_calls++;
 
     if (profundidade > m->max_depth)
@@ -336,7 +334,6 @@ int verify_sort(int arr[], int n){
     for (int i = 1; i < n; i++){
         if (arr[i-1] > arr[i])   return -1;
     }
-
     return 1;
 }
 

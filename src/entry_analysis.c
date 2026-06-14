@@ -126,13 +126,12 @@ distribution_analysis entry_distr(int *arr, int n, int *min_max){
     return distr;
 }
 
-//função analyse_entry: coleta todas as características do vetor de entrada. retorna um struct do tipo entry_analysis contendo:
+//função analyse_entry: coleta características a mais do vetor de entrada. retorna um struct do tipo entry_analysis contendo:
 /*
-tamanho do vetor;
-cópia do vetor desordenado;
-index do vetor na entrada;
 amplitude;
-struct de características de distribuição do vetor de entrada;
+desordem;
+densidade de duplicatas;
+dispersão;
 */
 entry_analysis analyse_entry(int *arr, int n, int index){
 
